@@ -45,8 +45,8 @@ Field experiments apply randomized controlled trials in natural settings rather 
 ### Quasi-Experiments
 Quasi-experiments assign treatments without randomization, using naturally occurring variations or policy changes as the treatment assignment mechanism. They include methods such as:
 
-- **Regression Discontinuity (RD)**: Exploits cutoffs in policy eligibility to estimate causal effects.
-- **Difference-in-Differences (DiD)**: Compares changes over time between treatment and control groups.
+- Regression Discontinuity (RD): Exploits cutoffs in policy eligibility to estimate causal effects.
+- Difference-in-Differences (DiD): Compares changes over time between treatment and control groups.
 
 Quasi-experiments are useful when randomization is impractical or unethical. They rely on weaker assumptions than observational studies but require rigorous design and robustness checks.
 
