@@ -85,9 +85,8 @@ This example evaluates the impact of an educational intervention on student perf
 ```python
 import pandas as pd
 import numpy as np
-```
 
-``` 
+
 data = pd.read_csv('educational_intervention.csv')
 np.random.seed(42)
 data['Treatment'] = np.random.binomial(1, 0.5, size=len(data))
