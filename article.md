@@ -1,3 +1,8 @@
+---
+canonical_link: "https://medium.com/p/278d7f497daa"
+date_exported_from_medium: "November 10, 2025"
+---
+
 # Design of Experiments for Causal Inference in Econometric Modeling of Public Policy Public policy decisions often require understanding cause-and-effect
 relationships. Policymakers need to know whether a policy intervention...
 
@@ -122,6 +127,4 @@ print(f'Treatment Effect: t-statistic = {t_stat}, p-value = {p_value}')
 ```
 
 ###  
-Design of Experiments provides a framework for causal inference in public policy. It eliminates confounding variables, minimizes bias, and establishes credible causal relationships. By using Randomized Controlled Trials, Field Experiments, and Factorial Designs, policymakers can evaluate the effectiveness of interventions and optimize policy designs. Design of Experiments transforms public policy analysis from correlation to causality, empowering policymakers to make impactful decisions. [View original.](https://medium.com/p/278d7f497daa)
-
-Exported from [Medium](https://medium.com) on November 10, 2025.
+Design of Experiments provides a framework for causal inference in public policy. It eliminates confounding variables, minimizes bias, and establishes credible causal relationships. By using Randomized Controlled Trials, Field Experiments, and Factorial Designs, policymakers can evaluate the effectiveness of interventions and optimize policy designs. Design of Experiments transforms public policy analysis from correlation to causality, empowering policymakers to make impactful decisions.
