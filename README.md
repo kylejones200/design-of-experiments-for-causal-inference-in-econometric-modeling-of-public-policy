@@ -11,14 +11,7 @@ In public policy, DoE involves deliberately manipulating one or more variables (
 
 This chapter explores how to use Design of Experiments for causal inference in public policy. It covers theoretical foundations, practical implementation in Python, and a case study on evaluating the impact of educational interventions on student performance. The chapter demonstrates how DoE informs policy decisions, from social programs to public health campaigns and regulatory reforms.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
