@@ -1,21 +1,47 @@
-# Design of Experiments for Causal Inference in Econometric Modeling of Public Policy
+# Design of Experiments for Causal Inference in Public Policy
 
-Published: draft
-Medium: [https://medium.com/@kyle-t-jones/design-of-experiments-for-causal-inference-in-econometric-modeling-of-public-policy-278d7f497daa](https://medium.com/@kyle-t-jones/design-of-experiments-for-causal-inference-in-econometric-modeling-of-public-policy-278d7f497daa)
+Corrected companion for:
 
-## Business context
+https://medium.com/@kyle-t-jones/design-of-experiments-for-causal-inference-in-econometric-modeling-of-public-policy-278d7f497daa
 
-Public policy decisions often require understanding cause-and-effect relationships. Policymakers need to know whether a policy intervention works and how it influences social, economic, or health outcomes. Design of Experiments (DoE) provides a powerful framework for establishing causality. It goes beyond observational studies by creating controlled environments where causal relationships can be rigorously tested.
+- [`ARTICLE.md`](ARTICLE.md) — paste-ready rewrite
+- [`MEDIUM_EDIT.md`](MEDIUM_EDIT.md) — live-post checklist
+- [`figures/doe-policy.png`](figures/doe-policy.png) — article infographic
 
-In public policy, DoE involves deliberately manipulating one or more variables (treatments) while controlling others to measure their causal impact on an outcome. This approach minimizes confounding variables and biases, allowing policymakers to make evidence-based decisions.
+## What was wrong in the live post
 
-This chapter explores how to use Design of Experiments for causal inference in public policy. It covers theoretical foundations, practical implementation in Python, and a case study on evaluating the impact of educational interventions on student performance. The chapter demonstrates how DoE informs policy decisions, from social programs to public health campaigns and regulatory reforms.
+The published code loads a dataset that already has `Post_Test_Score`, then draws a **new** random `Treatment` column and compares means. Labels drawn after outcomes exist are unrelated to who received the program, so the estimated effect sits near zero even when the intervention worked.
 
+## What this reproduces
 
+Synthetic `data/educational_intervention.csv` (2,000 students, seed 42, true effect **+5** points). Treatment is assigned **before** the post-test:
+
+| Estimator | Result |
+| --- | ---: |
+| Real assignment ATE | **≈ +4.7** (95% CI ≈ +3.8 to +5.5) |
+| Post-hoc random re-labels (mean of many draws) | **≈ 0.0** |
+
+## Quick start
+
+```bash
+pip install -r requirements.txt
+python scripts/estimate_ate.py
+pytest
+```
+
+Regenerate the CSV (same seed path as the infographic):
+
+```bash
+python scripts/generate_data.py
+```
+
+## Figures
+
+- `figures/doe-policy.png` — from `~/medium-infographics/doe-policy/` (commit `990c334`)
 
 ## Disclaimer
 
-Educational/demo code only. Not financial, safety, or engineering advice. Use at your own risk. Verify results independently before any production or operational use.
+Educational/demo code only. Not financial, legal, or policy advice. The CSV is synthetic.
 
 ## License
 

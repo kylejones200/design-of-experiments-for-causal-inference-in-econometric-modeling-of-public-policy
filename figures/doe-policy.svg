@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 856" font-family="'Iowan Old Style','Palatino','Georgia',serif" width="1400" height="856">
+<rect width="1400" height="856" fill="#fcfcf9"/>
+<text x="120.0" y="64.0" font-size="11.5" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="2.6">CAUSAL INFERENCE &#183; DESIGN OF EXPERIMENTS FOR PUBLIC POLICY</text>
+<text x="120.0" y="104.0" font-size="31" fill="#1c1b17" text-anchor="start">Randomize before the outcome, or you measure nothing</text>
+<text x="120.0" y="134.0" font-size="14.5" fill="#56544c" text-anchor="start" font-style="italic">An experiment&#8217;s power comes from assigning treatment first. Labels drawn after the scores exist find an effect near zero.</text>
+<text x="120.0" y="190.0" font-size="11" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="1.8">ONE PROGRAM, TWO ESTIMATES</text>
+<rect x="382.7" y="454.0" width="13.5" height="16.0" fill="#c9c6bb"/>
+<rect x="251.8" y="462.9" width="13.5" height="7.1" fill="#c9c6bb"/>
+<rect x="310.0" y="280.0" width="13.5" height="190.0" fill="#c9c6bb"/>
+<rect x="324.5" y="288.9" width="13.5" height="181.1" fill="#c9c6bb"/>
+<rect x="339.1" y="345.7" width="13.5" height="124.3" fill="#c9c6bb"/>
+<rect x="295.5" y="329.7" width="13.5" height="140.3" fill="#c9c6bb"/>
+<rect x="353.6" y="386.5" width="13.5" height="83.5" fill="#c9c6bb"/>
+<rect x="280.9" y="390.1" width="13.5" height="79.9" fill="#c9c6bb"/>
+<rect x="397.3" y="468.2" width="13.5" height="1.8" fill="#c9c6bb"/>
+<rect x="368.2" y="436.3" width="13.5" height="33.7" fill="#c9c6bb"/>
+<rect x="266.4" y="445.1" width="13.5" height="24.9" fill="#c9c6bb"/>
+<rect x="237.3" y="465.6" width="13.5" height="4.4" fill="#c9c6bb"/>
+<rect x="222.7" y="469.1" width="13.5" height="0.9" fill="#c9c6bb"/>
+<line x1="150" y1="470" x2="790" y2="470" stroke="#8b8880"/>
+<line x1="208.2" y1="470" x2="208.2" y2="475" stroke="#8b8880"/>
+<text x="208.2" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">&#8722;2.0</text>
+<line x1="324.5" y1="470" x2="324.5" y2="475" stroke="#8b8880"/>
+<text x="324.5" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">0</text>
+<line x1="440.9" y1="470" x2="440.9" y2="475" stroke="#8b8880"/>
+<text x="440.9" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">+2.0</text>
+<line x1="557.3" y1="470" x2="557.3" y2="475" stroke="#8b8880"/>
+<text x="557.3" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">+4.0</text>
+<line x1="673.6" y1="470" x2="673.6" y2="475" stroke="#8b8880"/>
+<text x="673.6" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">+6.0</text>
+<line x1="790.0" y1="470" x2="790.0" y2="475" stroke="#8b8880"/>
+<text x="790.0" y="490.0" font-size="11" fill="#8b8880" text-anchor="middle">+8.0</text>
+<text x="470.0" y="512.0" font-size="12" fill="#56544c" text-anchor="middle" font-style="italic">estimated effect on post-test score (points)</text>
+<text x="174.5" y="300.0" font-size="13" fill="#1c1b17" text-anchor="middle" font-weight="600">article&#8217;s code</text>
+<text x="174.5" y="318.0" font-size="11.5" fill="#8b8880" text-anchor="middle" font-style="italic">1,000 random re-labelings</text>
+<text x="174.5" y="334.0" font-size="11.5" fill="#8b8880" text-anchor="middle" font-style="italic">mean +0.0</text>
+<line x1="615.5" y1="240" x2="615.5" y2="470" stroke="#2a78d6" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="545.9" y1="380" x2="646.0" y2="380" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="596.0" cy="380" r="6" fill="#2a78d6"/>
+<text x="627.5" y="252.0" font-size="13" fill="#2a78d6" text-anchor="start" font-weight="600">true effect +5.0</text>
+<text x="658.0" y="376.0" font-size="13" fill="#2a78d6" text-anchor="start">real assignment: +4.7</text>
+<text x="658.0" y="394.0" font-size="11.5" fill="#2a78d6" text-anchor="start" font-style="italic">95% CI +3.8 to +5.5</text>
+<text x="120.0" y="552.0" font-size="13" fill="#1c1b17" text-anchor="start">Re-labeled at random, the &#8220;effect&#8221; is centred on zero; 6% of runs still look</text>
+<text x="120.0" y="572.0" font-size="13" fill="#1c1b17" text-anchor="start">significant at 5%, about the 5% false-positive rate: all of them are noise.</text>
+<text x="120.0" y="596.0" font-size="11.5" fill="#8b8880" text-anchor="start" font-style="italic">Schematic: synthetic data, 2,000 students, true effect +5.0 points, seed 42; not a real study.</text>
+<text x="860.0" y="190.0" font-size="11" fill="#56544c" text-anchor="start" font-weight="600" letter-spacing="1.8">WHO ASSIGNS TREATMENT, AND WHAT YOU MUST BELIEVE</text>
+<text x="860.0" y="224.0" font-size="14.5" fill="#2a78d6" text-anchor="start" font-weight="600">Randomized trial</text>
+<text x="860.0" y="243.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by researcher, by lottery</text>
+<text x="1340.0" y="243.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">nothing beyond the lottery</text>
+<text x="860.0" y="278.0" font-size="14.5" fill="#1c1b17" text-anchor="start">Field experiment</text>
+<text x="860.0" y="297.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by researcher, in the real setting</text>
+<text x="1340.0" y="297.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">the setting generalizes</text>
+<text x="860.0" y="332.0" font-size="14.5" fill="#1c1b17" text-anchor="start">Factorial design</text>
+<text x="860.0" y="351.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by researcher, several factors</text>
+<text x="1340.0" y="351.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">enough units per cell</text>
+<line x1="860" y1="362" x2="1340" y2="362" stroke="#8b8880" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="860.0" y="386.0" font-size="14.5" fill="#1c1b17" text-anchor="start">Regression discontinuity</text>
+<text x="860.0" y="405.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by an eligibility cutoff</text>
+<text x="1340.0" y="405.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">no sorting around the cutoff</text>
+<text x="860.0" y="440.0" font-size="14.5" fill="#1c1b17" text-anchor="start">Difference-in-differences</text>
+<text x="860.0" y="459.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by a policy change</text>
+<text x="1340.0" y="459.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">parallel trends without it</text>
+<text x="860.0" y="494.0" font-size="14.5" fill="#1c1b17" text-anchor="start">Natural experiment</text>
+<text x="860.0" y="513.0" font-size="12" fill="#56544c" text-anchor="start" font-style="italic">assigned by an outside shock</text>
+<text x="1340.0" y="513.0" font-size="12" fill="#8b8880" text-anchor="end" font-style="italic">the shock is as good as random</text>
+<text x="860.0" y="542.0" font-size="12" fill="#8b8880" text-anchor="start" font-style="italic">Above the dashed line the researcher randomizes; below it,</text>
+<text x="860.0" y="560.0" font-size="12" fill="#8b8880" text-anchor="start" font-style="italic">the assumption on the right does the work randomization would.</text>
+<rect x="120" y="646" width="1220" height="66" fill="#e6f0fb"/>
+<text x="140.0" y="672.0" font-size="11" fill="#2a78d6" text-anchor="start" font-weight="600" letter-spacing="1.8">THE ORDER THAT MAKES IT CAUSAL</text>
+<text x="140.0" y="698.0" font-size="14" fill="#1c1b17" text-anchor="start">balance-check baseline</text>
+<text x="308.6" y="698.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="332.6" y="698.0" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">randomize</text>
+<text x="414.4" y="698.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="438.4" y="698.0" font-size="14" fill="#1c1b17" text-anchor="start">deliver the program</text>
+<text x="585.1" y="698.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="609.1" y="698.0" font-size="14" fill="#1c1b17" text-anchor="start">measure the outcome</text>
+<text x="755.8" y="698.0" font-size="14" fill="#2a78d6" text-anchor="start">&#8594;</text>
+<text x="779.8" y="698.0" font-size="14" fill="#1c1b17" text-anchor="start">compare means</text>
+<line x1="120" y1="744" x2="1360" y2="744" stroke="#e4e2d8" stroke-width="1.2"/>
+<text x="120" y="770" font-size="11.5" fill="#56544c"><tspan font-weight="600" letter-spacing="1.5">METHOD</tspan><tspan dx="8">Simulation of the article&#8217;s code path: outcomes exist, then Treatment = Binomial(1, 0.5) is drawn and means compared. Assumptions column summarizes the standard</tspan></text>
+<text x="120" y="788" font-size="11.5" fill="#56544c">identifying condition for each design named in the article.</text>
+<text x="120" y="814" font-size="11.5" fill="#8b8880" font-style="italic">Companion to &#8220;Design of Experiments for Causal Inference in Econometric Modeling of Public Policy&#8221; &#8212; Kyle T. Jones &#183; Decision Systems Institute</text>
+</svg>
