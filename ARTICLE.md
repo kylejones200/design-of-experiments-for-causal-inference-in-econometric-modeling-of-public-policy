@@ -94,13 +94,21 @@ The critical rule: **use the treatment column that actually generated the outcom
 import pandas as pd
 from scipy.stats import ttest_ind, chi2_contingency
 import numpy as np
-
 data = pd.read_csv("educational_intervention.csv")
-
-# Treatment was assigned before Post_Test_Score was measured.
-# Do not overwrite it with a new random draw.
 treatment_group = data[data["Treatment"] == 1]
 control_group = data[data["Treatment"] == 0]
+print("Balance checks")
+for cov in ["Age", "Income", "Pre_Test_Score"]:
+    t, c = treatment_group[cov], control_group[cov]
+    smd = (t.mean() - c.mean()) / np.sqrt((t.var() + c.var()) / 2)
+    p = ttest_ind(t, c, equal_var=False).pvalue
+    print(f"  {cov:15s} SMD = {smd:+.3f}  Welch p = {p:.3f}")
+tab = pd.crosstab(data["Gender"], data["Treatment"])
+chi2, p, dof, _ = chi2_contingency(tab)
+pt = (treatment_group["Gender"] == "M").mean()
+pc = (control_group["Gender"] == "M").mean()
+smd = (pt - pc) / np.sqrt((pt * (1 - pt) + pc * (1 - pc)) / 2)
+print(f"  {'Gender (share M)':15s} SMD = {smd:+.3f}  chi-square p = {p:.3f}")
 ```
 
 If you are **planning** a future experiment and outcomes do not exist yet, randomize first, deliver the program, then collect outcomes. That order is what makes the contrast causal.
