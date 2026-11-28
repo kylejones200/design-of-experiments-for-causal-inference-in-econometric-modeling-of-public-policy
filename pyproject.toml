@@ -1,0 +1,13 @@
+[project]
+name = "design-of-experiments-for-causal-inference-in-econometric-modeling-of-public-policy"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "pytest>=7.0",
+]
+
+[tool.uv]
+package = false
