@@ -35,3 +35,7 @@ service-account*.json
 .AppleDouble
 # Backup files (may contain secrets)
 *.bak
+
+# Copy written by `python -m doe_policy.article_data` for the article's code (source: data/)
+/educational_intervention.csv
+*.csv.partial
