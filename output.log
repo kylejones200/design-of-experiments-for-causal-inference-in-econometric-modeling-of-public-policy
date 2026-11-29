@@ -1,0 +1,15 @@
+Data: data/educational_intervention.csv
+  n=2000 treated=991 control=1009
+Balance checks
+  Age              SMD = -0.003  Welch p = 0.946
+  Income           SMD = +0.032  Welch p = 0.472
+  Pre_Test_Score   SMD = -0.047  Welch p = 0.289
+  Gender (share M) SMD = +0.006  chi-square p = 0.926
+Treatment effect (real assignment)
+  Estimated ATE: +4.665
+  95% CI: +3.805 to +5.525
+  Welch t = 10.631, p = 1.03e-25
+Post-hoc random re-labeling (1000 draws)
+  Mean effect: -0.013
+  Significant at 5%: 5.9% of draws
+Figure: figures/relabel_vs_assignment.png
