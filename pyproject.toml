@@ -1,13 +1,45 @@
 [project]
-name = "design-of-experiments-for-causal-inference-in-econometric-modeling-of-public-policy"
+name = "doe-policy"
 version = "0.1.0"
+description = "Companion code for the Medium article 'Design of Experiments for Causal Inference in Econometric Modeling of Public Policy': balance checks, ATE, and post-hoc re-labeling."
+readme = "README.md"
 requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Kyle Jones" }]
 dependencies = [
-    "numpy>=1.24",
-    "pandas>=2.0",
-    "scipy>=1.10",
-    "pytest>=7.0",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.13",
 ]
 
-[tool.uv]
-package = false
+[project.scripts]
+doe-policy = "doe_policy.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.11",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/doe_policy"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["article.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "PLR2004", "T201"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004", "T201"]
+".pre-commit/**" = ["PLR2004"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
