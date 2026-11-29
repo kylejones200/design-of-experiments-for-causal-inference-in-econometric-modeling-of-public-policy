@@ -28,6 +28,18 @@ uv run python -m doe_policy      # numbers, output.log, figures/relabel_vs_assig
 uv run pytest -q
 ```
 
+### Run the article's code as published
+
+The post reads `educational_intervention.csv` from the working directory. Copy the bundled
+dataset to the repo root under that name (the copy is git-ignored):
+
+```bash
+uv run python -m doe_policy.article_data
+```
+
+Then paste the post's blocks into `uv run python` from the repo root; the line
+`data = pd.read_csv("educational_intervention.csv")` reads that file.
+
 Options (defaults are the article's values): `--data`, `--regenerate` (rewrite the dataset from the
 seeded generator), `--seed`, `--n-students`, `--true-effect`, `--n-relabels`, `--relabel-seed`,
 `--figure`, `--no-figure`, `--output-log`. All settings live in `src/doe_policy/config.py`.
